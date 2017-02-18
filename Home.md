@@ -78,23 +78,23 @@ Setup for presentation
 
 
 Judging Rubric
-Objective	Point Value	Success
-Construction	15	
-Does it have two Tiers?	5	
-Stability	5	
-Organization 	5	
+Objective	             Point Value	                        
+Construction	                 15	
+Does it have two Tiers?	         5	
+Stability	                 5	
+Organization 	                 5	
 Functionality	30	
-Ability to Move	10	
-Recognition of Flame	5	
-Extinguishing Candle	10	
-Doesn’t Hit Walls	5	
+Ability to Move	                  10	
+Recognition of Flame	          5	
+Extinguishing Candle	          10	
+Doesn’t Hit Walls	          5	
 Algorithm	50	
-Theory	5	
-Good Comments	5	
-Arbitrary Start (optional)	5	
-Arbitrary Candle Location (optional)	5	
-Efficiency of Algorithm	10	
-Creativity	10	
+Theory	                          5	
+Good Comments	                  5	
+Arbitrary Start (optional)	  5	
+Arbitrary Candle Location (optional)	        5	
+Efficiency of Algorithm	                        10	
+Creativity	                                10	
 Move Back to Initial Position (optional)	10	
 
 Time (15 points Max)	Seconds
